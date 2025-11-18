@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import IPInput from './components/IPInput';
 import ResultsDisplay from './components/ResultsDisplay';
+import ThemeToggle from './components/ThemeToggle';
 import { detectIPType } from './utils/ipValidator';
 import { checkBogon } from './utils/bogonChecker';
 import { fetchIPInfo } from './utils/ipinfoAPI';
@@ -52,6 +53,7 @@ function App() {
 
   return (
     <div className="app">
+      <ThemeToggle />
       <IPInput onCheck={handleCheck} />
 
       {loading && (

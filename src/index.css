@@ -9,13 +9,73 @@
   line-height: 1.6;
   font-weight: 400;
 
-  color: #1a1a1a;
-  background-color: #ffffff;
-
   font-synthesis: none;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+
+  /* Light theme (default) */
+  --bg-color: #ffffff;
+  --text-color: #1a1a1a;
+  --text-secondary: #666;
+  --card-bg: #ffffff;
+  --border-color: #e0e0e0;
+  --input-bg: #ffffff;
+  --input-border: #e0e0e0;
+  --input-focus: #4CAF50;
+  --primary: #4CAF50;
+  --primary-hover: #45a049;
+  --primary-light: #e8f5e9;
+  --footer-bg: #f9f9f9;
+  --error-bg: #ffebee;
+  --error-border: #ef5350;
+  --error-text: #c62828;
+  --warning-bg: #fff3e0;
+  --warning-border: #ff9800;
+  --success-bg: #e8f5e9;
+  --success-border: #4CAF50;
+  --badge-v4-bg: #e3f2fd;
+  --badge-v4-text: #1976d2;
+  --badge-v6-bg: #f3e5f5;
+  --badge-v6-text: #7b1fa2;
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.1);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+[data-theme="dark"] {
+  --bg-color: #1a1a1a;
+  --text-color: #e0e0e0;
+  --text-secondary: #a0a0a0;
+  --card-bg: #2d2d2d;
+  --border-color: #404040;
+  --input-bg: #2d2d2d;
+  --input-border: #404040;
+  --input-focus: #66BB6A;
+  --primary: #66BB6A;
+  --primary-hover: #81C784;
+  --primary-light: #2d3f2d;
+  --footer-bg: #242424;
+  --error-bg: #3d1f1f;
+  --error-border: #d32f2f;
+  --error-text: #ef9a9a;
+  --warning-bg: #3d2f1f;
+  --warning-border: #f57c00;
+  --success-bg: #1f3d1f;
+  --success-border: #66BB6A;
+  --badge-v4-bg: #1a2a3d;
+  --badge-v4-text: #64B5F6;
+  --badge-v6-bg: #2d1a3d;
+  --badge-v6-text: #CE93D8;
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.4);
+}
+
+:root,
+[data-theme="light"],
+[data-theme="dark"] {
+  color: var(--text-color);
+  background-color: var(--bg-color);
+  transition: background-color 0.3s ease, color 0.3s ease;
 }
 
 body {
@@ -32,6 +92,7 @@ body {
 h1, h2, h3, h4, h5, h6 {
   margin: 0;
   font-weight: 600;
+  color: var(--text-color);
 }
 
 p {
