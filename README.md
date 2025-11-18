@@ -18,7 +18,7 @@ A modern, client-side web application for checking IPv4 and IPv6 addresses, dete
 
 ## Demo
 
-Visit the live demo: [https://YOUR-USERNAME.github.io/ip-checker/](https://YOUR-USERNAME.github.io/ip-checker/)
+Visit the live demo: [https://miklinson.github.io/ip-checker/](https://miklinson.github.io/ip-checker/)
 
 ## Bogon Ranges
 
@@ -53,7 +53,7 @@ Reference: [ipinfo.io/bogon](https://ipinfo.io/bogon)
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/YOUR-USERNAME/ip-checker.git
+git clone https://github.com/miklinson/ip-checker.git
 cd ip-checker
 ```
 
@@ -110,7 +110,7 @@ This project is configured to automatically deploy to GitHub Pages when you push
 3. Under "Source", select "GitHub Actions"
 4. Push to the `main` branch to trigger deployment
 
-The site will be available at `https://YOUR-USERNAME.github.io/ip-checker/`
+The site will be available at `https://miklinson.github.io/ip-checker/`
 
 ## Local Development
 
@@ -169,4 +169,4 @@ MIT License - feel free to use this project for any purpose.
 
 ## Author
 
-Your Name - [GitHub Profile](https://github.com/YOUR-USERNAME)
+Mik Linson - [GitHub Profile](https://github.com/miklinson)
