@@ -1,0 +1,187 @@
+.results-container {
+  max-width: 800px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+.result-section {
+  margin-bottom: 2rem;
+}
+
+.result-section h2 {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+  color: #1a1a1a;
+}
+
+.info-card {
+  background: white;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 1.5rem;
+}
+
+.status-card {
+  border-radius: 8px;
+  padding: 1.5rem;
+  border: 2px solid;
+}
+
+.status-bogon {
+  background-color: #fff3e0;
+  border-color: #ff9800;
+}
+
+.status-public {
+  background-color: #e8f5e9;
+  border-color: #4CAF50;
+}
+
+.status-header {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.status-icon {
+  font-size: 1.5rem;
+}
+
+.status-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+.info-row {
+  display: flex;
+  padding: 0.75rem 0;
+  border-bottom: 1px solid #f0f0f0;
+  gap: 1rem;
+}
+
+.info-row:last-child {
+  border-bottom: none;
+}
+
+.info-row .label {
+  font-weight: 600;
+  color: #555;
+  min-width: 140px;
+  flex-shrink: 0;
+}
+
+.info-row .value {
+  color: #1a1a1a;
+  flex: 1;
+  word-break: break-all;
+}
+
+.mono {
+  font-family: 'Courier New', monospace;
+}
+
+.badge {
+  display: inline-block;
+  padding: 0.25rem 0.75rem;
+  border-radius: 12px;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.badge-v4 {
+  background-color: #e3f2fd;
+  color: #1976d2;
+}
+
+.badge-v6 {
+  background-color: #f3e5f5;
+  color: #7b1fa2;
+}
+
+.bogon-notice,
+.public-notice {
+  margin-top: 1rem;
+  padding: 1rem;
+  background-color: rgba(255, 255, 255, 0.5);
+  border-radius: 6px;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+.public-notice {
+  margin-top: 0;
+}
+
+.map-link {
+  margin-left: 1rem;
+  color: #4CAF50;
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+
+.map-link:hover {
+  text-decoration: underline;
+}
+
+.api-footer {
+  margin-top: 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid #f0f0f0;
+  font-size: 0.85rem;
+  color: #666;
+  text-align: center;
+}
+
+.api-footer a {
+  color: #4CAF50;
+  text-decoration: none;
+}
+
+.api-footer a:hover {
+  text-decoration: underline;
+}
+
+.error-box {
+  background-color: #ffebee;
+  border: 1px solid #ef5350;
+  border-radius: 8px;
+  padding: 1.5rem;
+  color: #c62828;
+}
+
+.error-box h3 {
+  margin-top: 0;
+  margin-bottom: 0.5rem;
+}
+
+.error-box p {
+  margin: 0.5rem 0;
+}
+
+.error-box .hint {
+  margin-top: 1rem;
+  font-size: 0.9rem;
+  color: #666;
+}
+
+@media (max-width: 600px) {
+  .info-row {
+    flex-direction: column;
+    gap: 0.25rem;
+  }
+
+  .info-row .label {
+    min-width: auto;
+  }
+
+  .result-section h2 {
+    font-size: 1.25rem;
+  }
+
+  .status-title {
+    font-size: 1.1rem;
+  }
+}
